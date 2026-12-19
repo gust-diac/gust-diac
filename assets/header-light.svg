@@ -1,46 +1,100 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="450" viewBox="0 0 1200 450" role="img" aria-labelledby="title desc">
 <title id="title">Gustavo Diaciunas</title>
 <desc id="desc">Animated GitHub profile card for Gustavo Diaciunas</desc>
 <defs>
   <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
-    <path d="M36 0H0V36" fill="none" stroke="#ccebd5" stroke-width="1"/>
+    <path d="M36 0H0V36" fill="none" stroke="#c9ead2" stroke-width="1"/>
   </pattern>
   <linearGradient id="glow" x1="0" y1="0" x2="1" y2="1">
-    <stop offset="0" stop-color="#008f4c" stop-opacity=".28"/>
-    <stop offset=".55" stop-color="#008f4c" stop-opacity="0"/>
-    <stop offset="1" stop-color="#6b8e00" stop-opacity=".16"/>
+    <stop offset="0" stop-color="#008f4c" stop-opacity=".26"/>
+    <stop offset=".52" stop-color="#008f4c" stop-opacity="0"/>
+    <stop offset="1" stop-color="#668c00" stop-opacity=".14"/>
   </linearGradient>
+  <linearGradient id="accentLine" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#008f4c"/>
+    <stop offset="1" stop-color="#668c00"/>
+  </linearGradient>
+  <filter id="softShadow" x="-20%" y="-20%" width="140%" height="140%">
+    <feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#9fc7aa" flood-opacity=".22"/>
+  </filter>
   <style>
     .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
     .sans { font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
     .fade { opacity: 0; animation: fade .8s ease forwards; }
-    .d1 { animation-delay: .12s; } .d2 { animation-delay: .24s; }
-    .d3 { animation-delay: .36s; } .d4 { animation-delay: .48s; }
+    .d1 { animation-delay: .10s; } .d2 { animation-delay: .20s; }
+    .d3 { animation-delay: .30s; } .d4 { animation-delay: .40s; }
+    .d5 { animation-delay: .50s; } .d6 { animation-delay: .60s; }
+    .d7 { animation-delay: .70s; } .d8 { animation-delay: .80s; }
     .blink { animation: blink 1.05s steps(1) infinite; }
-    .scan { animation: scan 5.5s ease-in-out infinite alternate; }
-    .pulse { animation: pulse 2.4s ease-in-out infinite; transform-origin: center; }
+    .scan { animation: scan 6s ease-in-out infinite alternate; }
+    .pulse { animation: pulse 2.4s ease-in-out infinite; }
+    .float { animation: float 4.5s ease-in-out infinite alternate; }
     .bar { transform-origin: left center; animation: grow 1.15s ease-out both; }
-    @keyframes fade { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
+    .dash { stroke-dasharray: 8 10; animation: dash 1.4s linear infinite; }
+    .role { opacity: 0; animation: roleCycle 12s ease-in-out infinite; }
+    .role2 { animation-delay: 3s; } .role3 { animation-delay: 6s; } .role4 { animation-delay: 9s; }
+    @keyframes fade { from { opacity: 0; transform: translateY(9px); } to { opacity: 1; transform: translateY(0); } }
     @keyframes blink { 0%, 48% { opacity: 1; } 49%, 100% { opacity: 0; } }
-    @keyframes scan { from { transform: translateX(-180px); opacity: .08; } to { transform: translateX(1180px); opacity: .28; } }
-    @keyframes pulse { 0%, 100% { opacity: .45; } 50% { opacity: 1; } }
+    @keyframes scan { from { transform: translateX(-190px); opacity: .06; } to { transform: translateX(1210px); opacity: .24; } }
+    @keyframes pulse { 0%, 100% { opacity: .42; } 50% { opacity: 1; } }
+    @keyframes float { from { transform: translateY(0); } to { transform: translateY(-9px); } }
     @keyframes grow { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+    @keyframes dash { to { stroke-dashoffset: -18; } }
+    @keyframes roleCycle {
+      0% { opacity: 0; transform: translateY(12px); }
+      4% { opacity: 1; transform: translateY(0); }
+      21% { opacity: 1; transform: translateY(0); }
+      25%, 100% { opacity: 0; transform: translateY(-10px); }
+    }
   </style>
 </defs>
-<rect width="1200" height="360" rx="24" fill="#f2fff6"/>
-<rect width="1200" height="360" rx="24" fill="url(#grid)"/>
-<rect width="1200" height="360" rx="24" fill="url(#glow)"/>
-<rect x="1" y="1" width="1198" height="358" rx="23" fill="none" stroke="#9ed8ae" stroke-width="2"/>
+<rect width="1200" height="450" rx="26" fill="#f2fff6"/>
+<rect width="1200" height="450" rx="26" fill="url(#grid)"/>
+<rect width="1200" height="450" rx="26" fill="url(#glow)"/>
+<rect class="scan" x="0" y="0" width="110" height="450" fill="#008f4c" opacity=".10"/>
+<rect x="1" y="1" width="1198" height="448" rx="25" fill="none" stroke="#91cf9f" stroke-width="2"/>
 
-<rect class="scan" x="0" y="0" width="120" height="360" fill="#008f4c" opacity=".12"/>
 <circle cx="48" cy="48" r="6" fill="#ff5f57"/><circle cx="72" cy="48" r="6" fill="#febc2e"/><circle cx="96" cy="48" r="6" fill="#008f4c"/>
-<text class="mono fade" x="128" y="55" font-size="19" fill="#52705c">~/gust-diac</text>
-<text class="mono fade d1" x="56" y="112" font-size="24" fill="#008f4c">$ whoami</text>
-<text class="sans fade d2" x="54" y="184" font-size="66" font-weight="800" fill="#102419">Gustavo Diaciunas</text>
-<text class="mono fade d3" x="58" y="232" font-size="25" fill="#52705c">data · automation · software · SAP</text>
-<text class="mono fade d4" x="58" y="286" font-size="20" fill="#102419">Systems Analysis and Development @ UMC</text>
-<text class="mono fade d4" x="58" y="320" font-size="19" fill="#52705c">Suzano, São Paulo, Brazil · English C1</text>
-<rect class="blink" x="552" y="264" width="13" height="26" fill="#008f4c"/>
-<circle class="pulse" cx="905" cy="72" r="3" fill="#008f4c" opacity=".7"><animate attributeName="cy" values="72;62;72" dur="3s" repeatCount="indefinite"/></circle><circle class="pulse" cx="955" cy="118" r="4" fill="#008f4c" opacity=".7"><animate attributeName="cy" values="118;108;118" dur="4s" repeatCount="indefinite"/></circle><circle class="pulse" cx="1010" cy="76" r="5" fill="#008f4c" opacity=".7"><animate attributeName="cy" values="76;66;76" dur="5s" repeatCount="indefinite"/></circle><circle class="pulse" cx="1062" cy="132" r="3" fill="#008f4c" opacity=".7"><animate attributeName="cy" values="132;122;132" dur="6s" repeatCount="indefinite"/></circle><circle class="pulse" cx="1118" cy="82" r="4" fill="#008f4c" opacity=".7"><animate attributeName="cy" values="82;72;82" dur="3s" repeatCount="indefinite"/></circle><circle class="pulse" cx="930" cy="190" r="5" fill="#008f4c" opacity=".7"><animate attributeName="cy" values="190;180;190" dur="4s" repeatCount="indefinite"/></circle><circle class="pulse" cx="990" cy="225" r="3" fill="#008f4c" opacity=".7"><animate attributeName="cy" values="225;215;225" dur="5s" repeatCount="indefinite"/></circle><circle class="pulse" cx="1055" cy="196" r="4" fill="#008f4c" opacity=".7"><animate attributeName="cy" values="196;186;196" dur="6s" repeatCount="indefinite"/></circle><circle class="pulse" cx="1125" cy="238" r="5" fill="#008f4c" opacity=".7"><animate attributeName="cy" values="238;228;238" dur="3s" repeatCount="indefinite"/></circle><circle class="pulse" cx="870" cy="262" r="3" fill="#008f4c" opacity=".7"><animate attributeName="cy" values="262;252;262" dur="4s" repeatCount="indefinite"/></circle><circle class="pulse" cx="1015" cy="292" r="4" fill="#008f4c" opacity=".7"><animate attributeName="cy" values="292;282;292" dur="5s" repeatCount="indefinite"/></circle><circle class="pulse" cx="1090" cy="300" r="5" fill="#008f4c" opacity=".7"><animate attributeName="cy" values="300;290;300" dur="6s" repeatCount="indefinite"/></circle>
-<text class="mono" x="900" y="330" font-size="18" fill="#52705c">@gust-diac</text>
+<text class="mono fade" x="128" y="55" font-size="19" fill="#4f6f5a">~/gust-diac/profile</text>
+<text class="mono fade d1" x="1138" y="55" text-anchor="end" font-size="18" fill="#4f6f5a">status: building</text>
+<text class="mono fade d1" x="56" y="118" font-size="24" fill="#008f4c">$ whoami</text>
+<text class="sans fade d2" x="54" y="196" font-size="72" font-weight="900" fill="#0d2415">Gustavo Diaciunas</text>
+<text class="mono fade d3" x="58" y="238" font-size="23" fill="#4f6f5a">@gust-diac</text>
+<text class="mono fade d3" x="58" y="274" font-size="31" font-weight="700" fill="#4f6f5a">&gt;</text>
+<text class="mono role" x="104" y="274" font-size="31" font-weight="700" fill="#008f4c">Data &amp; Automation</text><text class="mono role role2" x="104" y="274" font-size="31" font-weight="700" fill="#008f4c">Software Development</text><text class="mono role role3" x="104" y="274" font-size="31" font-weight="700" fill="#008f4c">SAP IS-U</text><text class="mono role role4" x="104" y="274" font-size="31" font-weight="700" fill="#008f4c">AI explorer</text>
+<rect class="blink" x="438" y="247" width="14" height="32" fill="#008f4c"/>
+<text class="sans fade d4" x="58" y="326" font-size="22" fill="#244c32">Systems Analysis and Development student at UMC</text>
+
+<g>
+  <rect x="56" y="352" width="128" height="34" rx="17" fill="#e9f9ee" stroke="#91cf9f"/>
+  <circle cx="72" cy="369" r="4" fill="#008f4c"/>
+  <text class="mono" x="84" y="375" font-size="17" fill="#244c32">Suzano, SP</text>
+</g>
+<g>
+  <rect x="194" y="352" width="128" height="34" rx="17" fill="#e9f9ee" stroke="#91cf9f"/>
+  <circle cx="210" cy="369" r="4" fill="#008f4c"/>
+  <text class="mono" x="222" y="375" font-size="17" fill="#244c32">English C1</text>
+</g>
+<g>
+  <rect x="332" y="352" width="256" height="34" rx="17" fill="#e9f9ee" stroke="#91cf9f"/>
+  <circle cx="348" cy="369" r="4" fill="#008f4c"/>
+  <text class="mono" x="360" y="375" font-size="17" fill="#244c32">Open to tech internship</text>
+</g>
+<g class="fade d3" filter="url(#softShadow)">
+  <rect x="824" y="104" width="316" height="272" rx="28" fill="#ffffff" stroke="#91cf9f" stroke-width="2"/>
+  <rect x="824" y="104" width="316" height="54" rx="28" fill="#e9f9ee"/>
+  <circle cx="856" cy="131" r="6" fill="#ff5f57"/><circle cx="880" cy="131" r="6" fill="#febc2e"/><circle cx="904" cy="131" r="6" fill="#008f4c"/>
+  <text class="mono" x="936" y="139" font-size="17" fill="#4f6f5a">identity.json</text>
+  <g>
+    <animateTransform attributeName="transform" type="rotate" from="0 982 232" to="360 982 232" dur="18s" repeatCount="indefinite"/>
+    <circle cx="982" cy="232" r="72" fill="none" stroke="#91cf9f" stroke-width="2" stroke-dasharray="7 12"/>
+    <circle cx="982" cy="160" r="7" fill="#008f4c"/>
+    <circle cx="1054" cy="232" r="5" fill="#668c00"/>
+    <circle cx="982" cy="304" r="5" fill="#00a86b"/>
+  </g>
+  <circle cx="982" cy="232" r="56" fill="#d8f3e0" stroke="#008f4c" stroke-width="2"/>
+  <text class="sans" x="982" y="251" text-anchor="middle" font-size="46" font-weight="900" fill="#0d2415">GD</text>
+  <text class="mono" x="982" y="340" text-anchor="middle" font-size="17" fill="#4f6f5a">"versatility": true</text>
+</g>
+<circle class="pulse" cx="790" cy="82" r="3" fill="#008f4c"><animate attributeName="cy" values="82;70;82" dur="3s" repeatCount="indefinite"/></circle><circle class="pulse" cx="850" cy="58" r="4" fill="#008f4c"><animate attributeName="cy" values="58;46;58" dur="4s" repeatCount="indefinite"/></circle><circle class="pulse" cx="1128" cy="76" r="5" fill="#008f4c"><animate attributeName="cy" values="76;64;76" dur="5s" repeatCount="indefinite"/></circle><circle class="pulse" cx="1150" cy="178" r="3" fill="#008f4c"><animate attributeName="cy" values="178;166;178" dur="6s" repeatCount="indefinite"/></circle><circle class="pulse" cx="770" cy="330" r="4" fill="#008f4c"><animate attributeName="cy" values="330;318;330" dur="3s" repeatCount="indefinite"/></circle><circle class="pulse" cx="1118" cy="348" r="5" fill="#008f4c"><animate attributeName="cy" values="348;336;348" dur="4s" repeatCount="indefinite"/></circle><circle class="pulse" cx="1018" cy="52" r="3" fill="#008f4c"><animate attributeName="cy" values="52;40;52" dur="5s" repeatCount="indefinite"/></circle>
 </svg>

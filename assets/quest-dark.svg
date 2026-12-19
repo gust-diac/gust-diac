@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="575" viewBox="0 0 1200 575" role="img" aria-labelledby="title desc">
+<title id="title">Current quest and roadmap</title>
+<desc id="desc">Animated GitHub profile card for Gustavo Diaciunas</desc>
+<defs>
+  <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+    <path d="M36 0H0V36" fill="none" stroke="#10301b" stroke-width="1"/>
+  </pattern>
+  <linearGradient id="glow" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#39ff88" stop-opacity=".26"/>
+    <stop offset=".52" stop-color="#39ff88" stop-opacity="0"/>
+    <stop offset="1" stop-color="#d7ff5f" stop-opacity=".14"/>
+  </linearGradient>
+  <linearGradient id="accentLine" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#39ff88"/>
+    <stop offset="1" stop-color="#d7ff5f"/>
+  </linearGradient>
+  <filter id="softShadow" x="-20%" y="-20%" width="140%" height="140%">
+    <feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#000000" flood-opacity=".22"/>
+  </filter>
+  <style>
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    .sans { font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+    .fade { opacity: 0; animation: fade .8s ease forwards; }
+    .d1 { animation-delay: .10s; } .d2 { animation-delay: .20s; }
+    .d3 { animation-delay: .30s; } .d4 { animation-delay: .40s; }
+    .d5 { animation-delay: .50s; } .d6 { animation-delay: .60s; }
+    .d7 { animation-delay: .70s; } .d8 { animation-delay: .80s; }
+    .blink { animation: blink 1.05s steps(1) infinite; }
+    .scan { animation: scan 6s ease-in-out infinite alternate; }
+    .pulse { animation: pulse 2.4s ease-in-out infinite; }
+    .float { animation: float 4.5s ease-in-out infinite alternate; }
+    .bar { transform-origin: left center; animation: grow 1.15s ease-out both; }
+    .dash { stroke-dasharray: 8 10; animation: dash 1.4s linear infinite; }
+    .role { opacity: 0; animation: roleCycle 12s ease-in-out infinite; }
+    .role2 { animation-delay: 3s; } .role3 { animation-delay: 6s; } .role4 { animation-delay: 9s; }
+    @keyframes fade { from { opacity: 0; transform: translateY(9px); } to { opacity: 1; transform: translateY(0); } }
+    @keyframes blink { 0%, 48% { opacity: 1; } 49%, 100% { opacity: 0; } }
+    @keyframes scan { from { transform: translateX(-190px); opacity: .06; } to { transform: translateX(1210px); opacity: .24; } }
+    @keyframes pulse { 0%, 100% { opacity: .42; } 50% { opacity: 1; } }
+    @keyframes float { from { transform: translateY(0); } to { transform: translateY(-9px); } }
+    @keyframes grow { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+    @keyframes dash { to { stroke-dashoffset: -18; } }
+    @keyframes roleCycle {
+      0% { opacity: 0; transform: translateY(12px); }
+      4% { opacity: 1; transform: translateY(0); }
+      21% { opacity: 1; transform: translateY(0); }
+      25%, 100% { opacity: 0; transform: translateY(-10px); }
+    }
+  </style>
+</defs>
+<rect width="1200" height="575" rx="26" fill="#06100a"/>
+<rect width="1200" height="575" rx="26" fill="url(#grid)"/>
+<rect width="1200" height="575" rx="26" fill="url(#glow)"/>
+<rect class="scan" x="0" y="0" width="110" height="575" fill="#39ff88" opacity=".10"/>
+<rect x="1" y="1" width="1198" height="573" rx="25" fill="none" stroke="#1f5132" stroke-width="2"/>
+
+
+<text class="mono fade" x="48" y="56" font-size="21" font-weight="700" fill="#39ff88">$ cat roadmap.md</text>
+<text class="sans fade d1" x="48" y="94" font-size="31" font-weight="800" fill="#eafff1">Current quest</text>
+<rect class="bar" x="48" y="110" width="118" height="5" rx="3" fill="url(#accentLine)"/>
+
+<g class="fade d2">
+  <rect x="48" y="158" width="1104" height="64" rx="18" fill="#0a1a10" stroke="#1f5132"/>
+  <rect x="70" y="174" width="132" height="32" rx="16" fill="#12331e" stroke="#1f5132"/>
+  <text class="mono" x="136" y="196" text-anchor="middle" font-size="15" font-weight="800" fill="#39ff88">NOW</text>
+  <text class="sans" x="232" y="198" font-size="23" font-weight="800" fill="#eafff1">First tech internship</text>
+  <text class="sans" x="600" y="198" font-size="18" fill="#a7cdb2">Development, data/BI, automation/AI or SAP in São Paulo.</text>
+</g>
+<g class="fade d3">
+  <rect x="48" y="240" width="1104" height="64" rx="18" fill="#0a1a10" stroke="#1f5132"/>
+  <rect x="70" y="256" width="132" height="32" rx="16" fill="#12331e" stroke="#1f5132"/>
+  <text class="mono" x="136" y="278" text-anchor="middle" font-size="15" font-weight="800" fill="#39ff88">BUILD</text>
+  <text class="sans" x="232" y="280" font-size="23" font-weight="800" fill="#eafff1">Financial Manager evolution</text>
+  <text class="sans" x="600" y="280" font-size="18" fill="#a7cdb2">Monthly totals, edit/delete, Excel validation, reports.</text>
+</g>
+<g class="fade d4">
+  <rect x="48" y="322" width="1104" height="64" rx="18" fill="#0a1a10" stroke="#1f5132"/>
+  <rect x="70" y="338" width="132" height="32" rx="16" fill="#12331e" stroke="#1f5132"/>
+  <text class="mono" x="136" y="360" text-anchor="middle" font-size="15" font-weight="800" fill="#39ff88">RESEARCH</text>
+  <text class="sans" x="232" y="362" font-size="23" font-weight="800" fill="#eafff1">Scientific initiation in AI</text>
+  <text class="sans" x="600" y="362" font-size="18" fill="#a7cdb2">Research with method, not only content consumption.</text>
+</g>
+<g class="fade d5">
+  <rect x="48" y="404" width="1104" height="64" rx="18" fill="#0a1a10" stroke="#1f5132"/>
+  <rect x="70" y="420" width="132" height="32" rx="16" fill="#12331e" stroke="#1f5132"/>
+  <text class="mono" x="136" y="442" text-anchor="middle" font-size="15" font-weight="800" fill="#39ff88">PEOPLE</text>
+  <text class="sans" x="232" y="444" font-size="23" font-weight="800" fill="#eafff1">Hackathons and events</text>
+  <text class="sans" x="600" y="444" font-size="18" fill="#a7cdb2">Build with people, learn outside my usual environment.</text>
+</g>
+<g class="fade d2">
+  <rect x="48" y="486" width="1104" height="64" rx="18" fill="#0a1a10" stroke="#1f5132"/>
+  <rect x="70" y="502" width="132" height="32" rx="16" fill="#12331e" stroke="#1f5132"/>
+  <text class="mono" x="136" y="524" text-anchor="middle" font-size="15" font-weight="800" fill="#39ff88">FOUNDATION</text>
+  <text class="sans" x="232" y="526" font-size="23" font-weight="800" fill="#eafff1">SQL, Pandas and CS</text>
+  <text class="sans" x="600" y="526" font-size="18" fill="#a7cdb2">Theory and patterns first, then real project application.</text>
+</g>
+</svg>

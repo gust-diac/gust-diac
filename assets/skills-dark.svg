@@ -1,0 +1,269 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="710" viewBox="0 0 1200 710" role="img" aria-labelledby="title desc">
+<title id="title">Skills arsenal</title>
+<desc id="desc">Animated GitHub profile card for Gustavo Diaciunas</desc>
+<defs>
+  <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+    <path d="M36 0H0V36" fill="none" stroke="#10301b" stroke-width="1"/>
+  </pattern>
+  <linearGradient id="glow" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#39ff88" stop-opacity=".26"/>
+    <stop offset=".52" stop-color="#39ff88" stop-opacity="0"/>
+    <stop offset="1" stop-color="#d7ff5f" stop-opacity=".14"/>
+  </linearGradient>
+  <linearGradient id="accentLine" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#39ff88"/>
+    <stop offset="1" stop-color="#d7ff5f"/>
+  </linearGradient>
+  <filter id="softShadow" x="-20%" y="-20%" width="140%" height="140%">
+    <feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#000000" flood-opacity=".22"/>
+  </filter>
+  <style>
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    .sans { font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+    .fade { opacity: 0; animation: fade .8s ease forwards; }
+    .d1 { animation-delay: .10s; } .d2 { animation-delay: .20s; }
+    .d3 { animation-delay: .30s; } .d4 { animation-delay: .40s; }
+    .d5 { animation-delay: .50s; } .d6 { animation-delay: .60s; }
+    .d7 { animation-delay: .70s; } .d8 { animation-delay: .80s; }
+    .blink { animation: blink 1.05s steps(1) infinite; }
+    .scan { animation: scan 6s ease-in-out infinite alternate; }
+    .pulse { animation: pulse 2.4s ease-in-out infinite; }
+    .float { animation: float 4.5s ease-in-out infinite alternate; }
+    .bar { transform-origin: left center; animation: grow 1.15s ease-out both; }
+    .dash { stroke-dasharray: 8 10; animation: dash 1.4s linear infinite; }
+    .role { opacity: 0; animation: roleCycle 12s ease-in-out infinite; }
+    .role2 { animation-delay: 3s; } .role3 { animation-delay: 6s; } .role4 { animation-delay: 9s; }
+    @keyframes fade { from { opacity: 0; transform: translateY(9px); } to { opacity: 1; transform: translateY(0); } }
+    @keyframes blink { 0%, 48% { opacity: 1; } 49%, 100% { opacity: 0; } }
+    @keyframes scan { from { transform: translateX(-190px); opacity: .06; } to { transform: translateX(1210px); opacity: .24; } }
+    @keyframes pulse { 0%, 100% { opacity: .42; } 50% { opacity: 1; } }
+    @keyframes float { from { transform: translateY(0); } to { transform: translateY(-9px); } }
+    @keyframes grow { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+    @keyframes dash { to { stroke-dashoffset: -18; } }
+    @keyframes roleCycle {
+      0% { opacity: 0; transform: translateY(12px); }
+      4% { opacity: 1; transform: translateY(0); }
+      21% { opacity: 1; transform: translateY(0); }
+      25%, 100% { opacity: 0; transform: translateY(-10px); }
+    }
+  </style>
+</defs>
+<rect width="1200" height="710" rx="26" fill="#06100a"/>
+<rect width="1200" height="710" rx="26" fill="url(#grid)"/>
+<rect width="1200" height="710" rx="26" fill="url(#glow)"/>
+<rect class="scan" x="0" y="0" width="110" height="710" fill="#39ff88" opacity=".10"/>
+<rect x="1" y="1" width="1198" height="708" rx="25" fill="none" stroke="#1f5132" stroke-width="2"/>
+
+
+<text class="mono fade" x="48" y="56" font-size="21" font-weight="700" fill="#39ff88">$ ls ./skills</text>
+<text class="sans fade d1" x="48" y="94" font-size="31" font-weight="800" fill="#eafff1">Skills arsenal</text>
+<rect class="bar" x="48" y="110" width="118" height="5" rx="3" fill="url(#accentLine)"/>
+<text class="sans fade d2" x="48" y="136" font-size="20" fill="#a7cdb2">Supported skills only. AI is an exploration track, not a finished specialty.</text>
+
+<g class="fade d2" filter="url(#softShadow)">
+  <rect x="48" y="150" width="536" height="158" rx="20" fill="#0a1a10" stroke="#1f5132"/>
+  
+<g class="float">
+  <circle cx="96" cy="198" r="27" fill="#12331e" stroke="#1f5132" stroke-width="2"/>
+  <circle class="pulse" cx="96" cy="198" r="34" fill="none" stroke="#39ff88" stroke-opacity=".45"/>
+  <text class="mono" x="96" y="206" text-anchor="middle" font-size="21" font-weight="800" fill="#39ff88">&lt;/&gt;</text>
+</g>
+  <text class="sans" x="138" y="207" font-size="24" font-weight="800" fill="#eafff1">Development</text>
+  
+<g>
+  <rect x="76" y="228" width="82" height="34" rx="17" fill="#0f2717" stroke="#1f5132"/>
+  <circle cx="92" cy="245" r="4" fill="#39ff88"/>
+  <text class="mono" x="104" y="251" font-size="15" fill="#c9ecd3">Python</text>
+</g>
+<g>
+  <rect x="166" y="228" width="82" height="34" rx="17" fill="#0f2717" stroke="#1f5132"/>
+  <circle cx="182" cy="245" r="4" fill="#39ff88"/>
+  <text class="mono" x="194" y="251" font-size="15" fill="#c9ecd3">Django</text>
+</g>
+<g>
+  <rect x="256" y="228" width="56" height="34" rx="17" fill="#0f2717" stroke="#1f5132"/>
+  <circle cx="272" cy="245" r="4" fill="#39ff88"/>
+  <text class="mono" x="284" y="251" font-size="15" fill="#c9ecd3">SQL</text>
+</g>
+<g>
+  <rect x="320" y="228" width="82" height="34" rx="17" fill="#0f2717" stroke="#1f5132"/>
+  <circle cx="336" cy="245" r="4" fill="#39ff88"/>
+  <text class="mono" x="348" y="251" font-size="15" fill="#c9ecd3">SQLite</text>
+</g>
+<g>
+  <rect x="410" y="228" width="64" height="34" rx="17" fill="#0f2717" stroke="#1f5132"/>
+  <circle cx="426" cy="245" r="4" fill="#39ff88"/>
+  <text class="mono" x="438" y="251" font-size="15" fill="#c9ecd3">HTML</text>
+</g>
+<g>
+  <rect x="482" y="228" width="56" height="34" rx="17" fill="#0f2717" stroke="#1f5132"/>
+  <circle cx="498" cy="245" r="4" fill="#39ff88"/>
+  <text class="mono" x="510" y="251" font-size="15" fill="#c9ecd3">CSS</text>
+</g>
+<g>
+  <rect x="76" y="266" width="117" height="34" rx="17" fill="#0f2717" stroke="#1f5132"/>
+  <circle cx="92" cy="283" r="4" fill="#39ff88"/>
+  <text class="mono" x="104" y="289" font-size="15" fill="#c9ecd3">JavaScript</text>
+</g>
+<g>
+  <rect x="201" y="266" width="56" height="34" rx="17" fill="#0f2717" stroke="#1f5132"/>
+  <circle cx="217" cy="283" r="4" fill="#39ff88"/>
+  <text class="mono" x="229" y="289" font-size="15" fill="#c9ecd3">Git</text>
+</g>
+<g>
+  <rect x="265" y="266" width="82" height="34" rx="17" fill="#0f2717" stroke="#1f5132"/>
+  <circle cx="281" cy="283" r="4" fill="#39ff88"/>
+  <text class="mono" x="293" y="289" font-size="15" fill="#c9ecd3">GitHub</text>
+</g>
+</g>
+<g class="fade d3" filter="url(#softShadow)">
+  <rect x="616" y="150" width="536" height="158" rx="20" fill="#0a1a10" stroke="#1f5132"/>
+  
+<g class="float">
+  <circle cx="664" cy="198" r="27" fill="#12331e" stroke="#1f5132" stroke-width="2"/>
+  <circle class="pulse" cx="664" cy="198" r="34" fill="none" stroke="#39ff88" stroke-opacity=".45"/>
+  <text class="mono" x="664" y="206" text-anchor="middle" font-size="21" font-weight="800" fill="#39ff88">BI</text>
+</g>
+  <text class="sans" x="706" y="207" font-size="24" font-weight="800" fill="#eafff1">Data / BI</text>
+  
+<g>
+  <rect x="644" y="228" width="99" height="34" rx="17" fill="#0f2717" stroke="#1f5132"/>
+  <circle cx="660" cy="245" r="4" fill="#39ff88"/>
+  <text class="mono" x="672" y="251" font-size="15" fill="#c9ecd3">Power BI</text>
+</g>
+<g>
+  <rect x="751" y="228" width="56" height="34" rx="17" fill="#0f2717" stroke="#1f5132"/>
+  <circle cx="767" cy="245" r="4" fill="#39ff88"/>
+  <text class="mono" x="779" y="251" font-size="15" fill="#c9ecd3">DAX</text>
+</g>
+<g>
+  <rect x="815" y="228" width="125" height="34" rx="17" fill="#0f2717" stroke="#1f5132"/>
+  <circle cx="831" cy="245" r="4" fill="#39ff88"/>
+  <text class="mono" x="843" y="251" font-size="15" fill="#c9ecd3">Power Query</text>
+</g>
+<g>
+  <rect x="948" y="228" width="73" height="34" rx="17" fill="#0f2717" stroke="#1f5132"/>
+  <circle cx="964" cy="245" r="4" fill="#39ff88"/>
+  <text class="mono" x="976" y="251" font-size="15" fill="#c9ecd3">Excel</text>
+</g>
+<g>
+  <rect x="1029" y="228" width="82" height="34" rx="17" fill="#0f2717" stroke="#1f5132"/>
+  <circle cx="1045" cy="245" r="4" fill="#39ff88"/>
+  <text class="mono" x="1057" y="251" font-size="15" fill="#c9ecd3">Pandas</text>
+</g>
+<g>
+  <rect x="644" y="266" width="64" height="34" rx="17" fill="#0f2717" stroke="#1f5132"/>
+  <circle cx="660" cy="283" r="4" fill="#39ff88"/>
+  <text class="mono" x="672" y="289" font-size="15" fill="#c9ecd3">KPIs</text>
+</g>
+<g>
+  <rect x="716" y="266" width="117" height="34" rx="17" fill="#0f2717" stroke="#1f5132"/>
+  <circle cx="732" cy="283" r="4" fill="#39ff88"/>
+  <text class="mono" x="744" y="289" font-size="15" fill="#c9ecd3">Dashboards</text>
+</g>
+</g>
+<g class="fade d4" filter="url(#softShadow)">
+  <rect x="48" y="326" width="536" height="158" rx="20" fill="#0a1a10" stroke="#1f5132"/>
+  
+<g class="float">
+  <circle cx="96" cy="374" r="27" fill="#12331e" stroke="#1f5132" stroke-width="2"/>
+  <circle class="pulse" cx="96" cy="374" r="34" fill="none" stroke="#39ff88" stroke-opacity=".45"/>
+  <text class="mono" x="96" y="382" text-anchor="middle" font-size="21" font-weight="800" fill="#39ff88">AUTO</text>
+</g>
+  <text class="sans" x="138" y="383" font-size="24" font-weight="800" fill="#eafff1">Automation</text>
+  
+<g>
+  <rect x="76" y="404" width="151" height="34" rx="17" fill="#0f2717" stroke="#1f5132"/>
+  <circle cx="92" cy="421" r="4" fill="#39ff88"/>
+  <text class="mono" x="104" y="427" font-size="15" fill="#c9ecd3">Power Automate</text>
+</g>
+<g>
+  <rect x="235" y="404" width="195" height="34" rx="17" fill="#0f2717" stroke="#1f5132"/>
+  <circle cx="251" cy="421" r="4" fill="#39ff88"/>
+  <text class="mono" x="263" y="427" font-size="15" fill="#c9ecd3">Workflow automation</text>
+</g>
+<g>
+  <rect x="76" y="442" width="195" height="34" rx="17" fill="#0f2717" stroke="#1f5132"/>
+  <circle cx="92" cy="459" r="4" fill="#39ff88"/>
+  <text class="mono" x="104" y="465" font-size="15" fill="#c9ecd3">Process improvement</text>
+</g>
+</g>
+<g class="fade d5" filter="url(#softShadow)">
+  <rect x="616" y="326" width="536" height="158" rx="20" fill="#0a1a10" stroke="#1f5132"/>
+  
+<g class="float">
+  <circle cx="664" cy="374" r="27" fill="#12331e" stroke="#1f5132" stroke-width="2"/>
+  <circle class="pulse" cx="664" cy="374" r="34" fill="none" stroke="#39ff88" stroke-opacity=".45"/>
+  <text class="mono" x="664" y="382" text-anchor="middle" font-size="21" font-weight="800" fill="#39ff88">SAP</text>
+</g>
+  <text class="sans" x="706" y="383" font-size="24" font-weight="800" fill="#eafff1">Enterprise / SAP</text>
+  
+<g>
+  <rect x="644" y="404" width="99" height="34" rx="17" fill="#0f2717" stroke="#1f5132"/>
+  <circle cx="660" cy="421" r="4" fill="#39ff88"/>
+  <text class="mono" x="672" y="427" font-size="15" fill="#c9ecd3">SAP IS-U</text>
+</g>
+<g>
+  <rect x="751" y="404" width="195" height="34" rx="17" fill="#0f2717" stroke="#1f5132"/>
+  <circle cx="767" cy="421" r="4" fill="#39ff88"/>
+  <text class="mono" x="779" y="427" font-size="15" fill="#c9ecd3">Customer operations</text>
+</g>
+<g>
+  <rect x="954" y="404" width="169" height="34" rx="17" fill="#0f2717" stroke="#1f5132"/>
+  <circle cx="970" cy="421" r="4" fill="#39ff88"/>
+  <text class="mono" x="982" y="427" font-size="15" fill="#c9ecd3">Process analysis</text>
+</g>
+</g>
+<g class="fade d2" filter="url(#softShadow)">
+  <rect x="48" y="502" width="536" height="158" rx="20" fill="#0a1a10" stroke="#1f5132"/>
+  
+<g class="float">
+  <circle cx="96" cy="550" r="27" fill="#12331e" stroke="#1f5132" stroke-width="2"/>
+  <circle class="pulse" cx="96" cy="550" r="34" fill="none" stroke="#39ff88" stroke-opacity=".45"/>
+  <text class="mono" x="96" y="558" text-anchor="middle" font-size="21" font-weight="800" fill="#39ff88">AI</text>
+</g>
+  <text class="sans" x="138" y="559" font-size="24" font-weight="800" fill="#eafff1">AI exploration</text>
+  
+<g>
+  <rect x="76" y="580" width="186" height="34" rx="17" fill="#0f2717" stroke="#1f5132"/>
+  <circle cx="92" cy="597" r="4" fill="#39ff88"/>
+  <text class="mono" x="104" y="603" font-size="15" fill="#c9ecd3">Prompt engineering</text>
+</g>
+<g>
+  <rect x="270" y="580" width="134" height="34" rx="17" fill="#0f2717" stroke="#1f5132"/>
+  <circle cx="286" cy="597" r="4" fill="#39ff88"/>
+  <text class="mono" x="298" y="603" font-size="15" fill="#c9ecd3">AI workflows</text>
+</g>
+<g>
+  <rect x="76" y="618" width="212" height="34" rx="17" fill="#0f2717" stroke="#1f5132"/>
+  <circle cx="92" cy="635" r="4" fill="#39ff88"/>
+  <text class="mono" x="104" y="641" font-size="15" fill="#c9ecd3">Practical experiments</text>
+</g>
+</g>
+<g class="fade d3" filter="url(#softShadow)">
+  <rect x="616" y="502" width="536" height="158" rx="20" fill="#0a1a10" stroke="#1f5132"/>
+  
+<g class="float">
+  <circle cx="664" cy="550" r="27" fill="#12331e" stroke="#1f5132" stroke-width="2"/>
+  <circle class="pulse" cx="664" cy="550" r="34" fill="none" stroke="#39ff88" stroke-opacity=".45"/>
+  <text class="mono" x="664" y="558" text-anchor="middle" font-size="21" font-weight="800" fill="#39ff88">C1</text>
+</g>
+  <text class="sans" x="706" y="559" font-size="24" font-weight="800" fill="#eafff1">Languages</text>
+  
+<g>
+  <rect x="644" y="580" width="117" height="34" rx="17" fill="#0f2717" stroke="#1f5132"/>
+  <circle cx="660" cy="597" r="4" fill="#39ff88"/>
+  <text class="mono" x="672" y="603" font-size="15" fill="#c9ecd3">Portuguese</text>
+</g>
+<g>
+  <rect x="769" y="580" width="117" height="34" rx="17" fill="#0f2717" stroke="#1f5132"/>
+  <circle cx="785" cy="597" r="4" fill="#39ff88"/>
+  <text class="mono" x="797" y="603" font-size="15" fill="#c9ecd3">English C1</text>
+</g>
+<g>
+  <rect x="894" y="580" width="169" height="34" rx="17" fill="#0f2717" stroke="#1f5132"/>
+  <circle cx="910" cy="597" r="4" fill="#39ff88"/>
+  <text class="mono" x="922" y="603" font-size="15" fill="#c9ecd3">EF SET certified</text>
+</g>
+</g>
+</svg>
