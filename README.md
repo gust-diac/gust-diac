@@ -75,3 +75,4 @@ Desenvolvedor em formação, com foco em **Python** e **análise de dados**. Gos
 </p>
 
 <p align="center"><sub>Visual feito com <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=gust-diac">GitSkins</a></sub></p>
+
