@@ -35,17 +35,24 @@
 <text class="mono fade" x="42" y="52" font-size="22" font-weight="700" fill="#39ff88">$ github --languages</text>
 
 <g class="fade d1">
-  <circle cx="52" cy="81" r="7" fill="#3776ab"/>
-  <text class="sans" x="72" y="88" font-size="19" fill="#e8fff0">Python</text>
+  <circle cx="52" cy="81" r="7" fill="#e34c26"/>
+  <text class="sans" x="72" y="88" font-size="19" fill="#e8fff0">HTML</text>
   <rect x="205" y="72" width="330" height="12" rx="6" fill="#14291a"/>
-  <rect class="bar" x="205" y="72" width="247" height="12" rx="6" fill="#3776ab"/>
-  <text class="mono" x="552" y="88" text-anchor="end" font-size="17" fill="#9fc7aa">75.0%</text>
+  <rect class="bar" x="205" y="72" width="313" height="12" rx="6" fill="#e34c26"/>
+  <text class="mono" x="552" y="88" text-anchor="end" font-size="17" fill="#9fc7aa">94.9%</text>
 </g>
 <g class="fade d2">
-  <circle cx="52" cy="119" r="7" fill="#e34c26"/>
-  <text class="sans" x="72" y="126" font-size="19" fill="#e8fff0">HTML</text>
+  <circle cx="52" cy="119" r="7" fill="#3776ab"/>
+  <text class="sans" x="72" y="126" font-size="19" fill="#e8fff0">Python</text>
   <rect x="205" y="110" width="330" height="12" rx="6" fill="#14291a"/>
-  <rect class="bar" x="205" y="110" width="82" height="12" rx="6" fill="#e34c26"/>
-  <text class="mono" x="552" y="126" text-anchor="end" font-size="17" fill="#9fc7aa">25.0%</text>
+  <rect class="bar" x="205" y="110" width="13" height="12" rx="6" fill="#3776ab"/>
+  <text class="mono" x="552" y="126" text-anchor="end" font-size="17" fill="#9fc7aa">4.2%</text>
+</g>
+<g class="fade d3">
+  <circle cx="52" cy="157" r="7" fill="#f1e05a"/>
+  <text class="sans" x="72" y="164" font-size="19" fill="#e8fff0">JavaScript</text>
+  <rect x="205" y="148" width="330" height="12" rx="6" fill="#14291a"/>
+  <rect class="bar" x="205" y="148" width="8" height="12" rx="6" fill="#f1e05a"/>
+  <text class="mono" x="552" y="164" text-anchor="end" font-size="17" fill="#9fc7aa">0.8%</text>
 </g>
 </svg>

@@ -37,7 +37,7 @@
 <g class="fade d1">
   <rect x="48" y="92" width="520" height="168" rx="20" fill="#ffffff" stroke="#9ed8ae"/>
   <text class="mono" x="78" y="137" font-size="24" font-weight="700" fill="#102419">diacdev_portfolio</text>
-  <text class="sans" x="78" y="174" font-size="19" fill="#52705c">Personal portfolio presenting software, data, AI</text><text class="sans" x="78" y="201" font-size="19" fill="#52705c">and SAP projects.</text>
+  <text class="sans" x="78" y="174" font-size="19" fill="#52705c">Project in development.</text>
   <circle cx="86" cy="232" r="7" fill="#e34c26"/>
   <text class="sans" x="104" y="239" font-size="18" fill="#52705c">HTML</text>
   <text class="mono" x="538" y="239" text-anchor="end" font-size="17" fill="#52705c">★ 0 · 2026-12-12</text>
@@ -45,7 +45,7 @@
 <g class="fade d2">
   <rect x="608" y="92" width="520" height="168" rx="20" fill="#ffffff" stroke="#9ed8ae"/>
   <text class="mono" x="638" y="137" font-size="24" font-weight="700" fill="#102419">sistema-lanchonete</text>
-  <text class="sans" x="638" y="174" font-size="19" fill="#52705c">Python terminal system for products,</text><text class="sans" x="638" y="201" font-size="19" fill="#52705c">collaborators and orders, with administrator and</text><text class="sans" x="638" y="228" font-size="19" fill="#52705c">collaborator profiles.</text>
+  <text class="sans" x="638" y="174" font-size="19" fill="#52705c">Programa em Python, executado no terminal, para</text><text class="sans" x="638" y="201" font-size="19" fill="#52705c">gerenciar produtos, colaboradores e pedidos de</text><text class="sans" x="638" y="228" font-size="19" fill="#52705c">uma lanchonete. Possui dois perfis (ADM e...</text>
   <circle cx="646" cy="232" r="7" fill="#3776ab"/>
   <text class="sans" x="664" y="239" font-size="18" fill="#52705c">Python</text>
   <text class="mono" x="1098" y="239" text-anchor="end" font-size="17" fill="#52705c">★ 0 · 2026-12-07</text>
@@ -53,7 +53,7 @@
 <g class="fade d3">
   <rect x="48" y="288" width="520" height="168" rx="20" fill="#ffffff" stroke="#9ed8ae"/>
   <text class="mono" x="78" y="333" font-size="24" font-weight="700" fill="#102419">HR-Enrollment-Analytics</text>
-  <text class="sans" x="78" y="370" font-size="19" fill="#52705c">HR enrollment analysis with data modeling and</text><text class="sans" x="78" y="397" font-size="19" fill="#52705c">indicators using Python, SQL and SQLite.</text>
+  <text class="sans" x="78" y="370" font-size="19" fill="#52705c">Project in development.</text>
   <circle cx="86" cy="428" r="7" fill="#3776ab"/>
   <text class="sans" x="104" y="435" font-size="18" fill="#52705c">Python</text>
   <text class="mono" x="538" y="435" text-anchor="end" font-size="17" fill="#52705c">★ 0 · 2026-09-30</text>
