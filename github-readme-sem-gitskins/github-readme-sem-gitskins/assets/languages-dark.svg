@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="590" height="280" viewBox="0 0 590 280" role="img" aria-labelledby="title desc">
+<title id="title">Most used languages</title>
+<desc id="desc">Animated GitHub profile card for Gustavo Diaciunas</desc>
+<defs>
+  <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+    <path d="M36 0H0V36" fill="none" stroke="#12351f" stroke-width="1"/>
+  </pattern>
+  <linearGradient id="glow" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#39ff88" stop-opacity=".28"/>
+    <stop offset=".55" stop-color="#39ff88" stop-opacity="0"/>
+    <stop offset="1" stop-color="#d7ff5f" stop-opacity=".16"/>
+  </linearGradient>
+  <style>
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    .sans { font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+    .fade { opacity: 0; animation: fade .8s ease forwards; }
+    .d1 { animation-delay: .12s; } .d2 { animation-delay: .24s; }
+    .d3 { animation-delay: .36s; } .d4 { animation-delay: .48s; }
+    .blink { animation: blink 1.05s steps(1) infinite; }
+    .scan { animation: scan 5.5s ease-in-out infinite alternate; }
+    .pulse { animation: pulse 2.4s ease-in-out infinite; transform-origin: center; }
+    .bar { transform-origin: left center; animation: grow 1.15s ease-out both; }
+    @keyframes fade { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
+    @keyframes blink { 0%, 48% { opacity: 1; } 49%, 100% { opacity: 0; } }
+    @keyframes scan { from { transform: translateX(-180px); opacity: .08; } to { transform: translateX(1180px); opacity: .28; } }
+    @keyframes pulse { 0%, 100% { opacity: .45; } 50% { opacity: 1; } }
+    @keyframes grow { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+  </style>
+</defs>
+<rect width="590" height="280" rx="24" fill="#07110b"/>
+<rect width="590" height="280" rx="24" fill="url(#grid)"/>
+<rect width="590" height="280" rx="24" fill="url(#glow)"/>
+<rect x="1" y="1" width="588" height="278" rx="23" fill="none" stroke="#1f5132" stroke-width="2"/>
+
+<text class="mono fade" x="42" y="52" font-size="22" font-weight="700" fill="#39ff88">$ github --languages</text>
+
+<g class="fade d1">
+  <circle cx="52" cy="81" r="7" fill="#3776ab"/>
+  <text class="sans" x="72" y="88" font-size="19" fill="#e8fff0">Python</text>
+  <rect x="205" y="72" width="330" height="12" rx="6" fill="#14291a"/>
+  <rect class="bar" x="205" y="72" width="247" height="12" rx="6" fill="#3776ab"/>
+  <text class="mono" x="552" y="88" text-anchor="end" font-size="17" fill="#9fc7aa">75.0%</text>
+</g>
+<g class="fade d2">
+  <circle cx="52" cy="119" r="7" fill="#e34c26"/>
+  <text class="sans" x="72" y="126" font-size="19" fill="#e8fff0">HTML</text>
+  <rect x="205" y="110" width="330" height="12" rx="6" fill="#14291a"/>
+  <rect class="bar" x="205" y="110" width="82" height="12" rx="6" fill="#e34c26"/>
+  <text class="mono" x="552" y="126" text-anchor="end" font-size="17" fill="#9fc7aa">25.0%</text>
+</g>
+</svg>
