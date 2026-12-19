@@ -80,6 +80,6 @@
 <g class="fade d1">
   <circle class="pulse" cx="54" cy="265" r="5" fill="#39ff88"/>
   <text class="sans" x="76" y="272" font-size="21" fill="#a7cdb2">Contributions / year</text>
-  <text class="mono" x="520" y="272" text-anchor="end" font-size="25" font-weight="800" fill="#eafff1">18</text>
+  <text class="mono" x="520" y="272" text-anchor="end" font-size="25" font-weight="800" fill="#eafff1">37</text>
 </g>
 </svg>
